@@ -1,0 +1,142 @@
+/* ==========================================================================
+   A Little World for Prabha — Keyframes, Scroll Reveals & Motion System
+   ========================================================================== */
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  14% { transform: scale(1.13); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.09); }
+  56% { transform: scale(1); }
+}
+
+@keyframes haloPulse {
+  0%, 100% { transform: scale(1); opacity: 0.72; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+
+@keyframes softFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes flicker {
+  0% { transform: translateX(-50%) scale(1, 1) rotate(-1.5deg); opacity: 0.96; }
+  30% { transform: translateX(-50%) scale(0.94, 1.08) rotate(1.5deg); opacity: 1; }
+  65% { transform: translateX(-50%) scale(1.05, 0.95) rotate(-1deg); opacity: 0.92; }
+  100% { transform: translateX(-50%) scale(0.97, 1.12) rotate(2deg); opacity: 1; }
+}
+
+@keyframes smokeRise {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0) scale(0.6);
+  }
+  20% {
+    opacity: 0.65;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(-50% + 14px), -74px) scale(2.8);
+  }
+}
+
+@keyframes eqBounce {
+  0%, 100% { height: 4px; }
+  50% { height: 14px; }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleInLove {
+  0% {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmerText {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+/* Scroll Reveal Utilities */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 780ms var(--ease-luxury), transform 780ms var(--ease-luxury);
+}
+
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 80ms; }
+.reveal-delay-2 { transition-delay: 160ms; }
+.reveal-delay-3 { transition-delay: 240ms; }
+.reveal-delay-4 { transition-delay: 320ms; }
+
+/* Gentle entrance for hero headings */
+.hero-animate {
+  animation: fadeSlideUp 950ms var(--ease-luxury) both;
+}
+.hero-animate-delay {
+  animation: fadeSlideUp 950ms var(--ease-luxury) 180ms both;
+}
+
+/* Subtle shimmering gold accent */
+.shimmer-gold {
+  background: linear-gradient(90deg, var(--gold), #FFF1D0, var(--pink), var(--gold));
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmerText 7s linear infinite;
+}
+
+/* Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
+  #ambient-canvas,
+  #fireworks-canvas,
+  .cursor-glow {
+    display: none !important;
+  }
+
+  .welcome-letter-body p,
+  .welcome-letter-date,
+  .welcome-letter-cta,
+  .letter-para,
+  .letter-signature-block {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

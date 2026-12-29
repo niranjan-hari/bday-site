@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Happy Birthday, Prabha! Interactive birthday cake, fireworks, and our dynamic relationship counter since 30 September 2022.">
+  <title>Happy Birthday, Prabha! | A Little World for Prabha ❤️</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23C1123F' d='M16 28s-11-6.9-11-15.2C5 8.1 8.4 5 12.2 5c2.2 0 3.8 1.2 3.8 1.2S17.6 5 19.8 5C23.6 5 27 8.1 27 12.8 27 21.1 16 28 16 28z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body data-page="birthday">
+  <main id="page-content">
+    <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
+
+    <section class="page-section">
+      <div class="container">
+        <header class="birthday-hero hero-animate">
+          <div class="chapter-eyebrow">Chapter V · Celebration</div>
+          <h1 class="birthday-main-title">HAPPY BIRTHDAY, PRABHA!</h1>
+          <p class="birthday-subline">Close your eyes, make the sweetest wish, my Kunja ✨</p>
+          <span class="date-signature">
+            <span class="heart-dot" aria-hidden="true">❤️</span>
+          </span>
+        </header>
+
+        <!-- Interactive CSS Birthday Cake -->
+        <div class="cake-stage reveal">
+          <div class="cake-container" id="birthday-cake" role="img" aria-label="Illustrated two-tier crimson and cream birthday cake with three lit candles">
+            <div class="cake-glow" aria-hidden="true"></div>
+            <div class="candles-row" aria-hidden="true">
+              <div class="candle">
+                <span class="candle-wick"></span>
+                <span class="candle-flame"></span>
+                <span class="candle-smoke"></span>
+              </div>
+              <div class="candle">
+                <span class="candle-wick"></span>
+                <span class="candle-flame"></span>
+                <span class="candle-smoke"></span>
+              </div>
+              <div class="candle">
+                <span class="candle-wick"></span>
+                <span class="candle-flame"></span>
+                <span class="candle-smoke"></span>
+              </div>
+            </div>
+            <div class="cake-tier cake-tier-top" aria-hidden="true">
+              <span class="cake-frosting"></span>
+              <span class="cake-heart-badge">♥</span>
+              <span class="cake-gold-band"></span>
+            </div>
+            <div class="cake-tier cake-tier-bottom" aria-hidden="true">
+              <span class="cake-frosting"></span>
+              <span class="cake-gold-band"></span>
+            </div>
+            <div class="cake-plate" aria-hidden="true"></div>
+          </div>
+
+          <div class="cake-actions">
+            <button type="button" class="btn btn-primary" id="btn-birthday-wish">Make a Birthday Wish ✨</button>
+            <button type="button" class="btn btn-ghost" id="btn-relight-candles" style="display: none;">Relight Candles</button>
+          </div>
+
+          <div class="wish-reveal" id="wish-reveal" aria-live="polite">
+            <h3>May Every Single Wish Come True, Papu! ❤️</h3>
+            <p>
+              I wish you soft mornings, loud laughter, fearless dreams, radiant health, and a lifetime of moments that make your heart dance. And quietly, Balu wishes to be right beside you through all of them.
+            </p>
+          </div>
+        </div>
+
+        <!-- Dynamic Relationship Duration Counter -->
+        <section class="counter-section reveal" aria-label="Relationship duration counter since 30 September 2022">
+          <h2 class="counter-title">One beautiful story. Countless memories.</h2>
+
+          <div class="counter-grid" aria-live="off">
+            <div class="counter-unit">
+              <div class="counter-value" id="count-years">—</div>
+              <div class="counter-label" id="label-years">Years</div>
+            </div>
+            <div class="counter-unit">
+              <div class="counter-value" id="count-months">—</div>
+              <div class="counter-label" id="label-months">Months</div>
+            </div>
+            <div class="counter-unit">
+              <div class="counter-value" id="count-days">—</div>
+              <div class="counter-label" id="label-days">Days</div>
+            </div>
+          </div>
+
+          <p class="counter-live-clock" id="count-live-clock" aria-hidden="true">00 hrs · 00 min · 00 sec</p>
+          <p class="counter-counting">And counting... ❤️</p>
+          <span class="date-signature">
+            <span class="heart-dot" aria-hidden="true">♥</span>
+          </span>
+        </section>
+      </div>
+    </section>
+
+    <footer class="chapter-footer">
+      <div class="container">
+        <div class="chapter-footer-inner">
+          <a href="letter.html" class="chapter-nav-link prev">
+            <span class="chapter-nav-dir">← Previous Chapter</span>
+            <span class="chapter-nav-title">IV. A Letter From Balu</span>
+          </a>
+          <a href="videos.html" class="chapter-nav-link next">
+            <span class="chapter-nav-dir">Next Chapter →</span>
+            <span class="chapter-nav-title">VI. Our Video Memories</span>
+          </a>
+        </div>
+        <p class="chapter-footer-note">Made with love for my dear Kunjaa.</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="js/media-config.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/counter.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/surprise.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,214 @@
+/* ==========================================================================
+   A Little World for Prabha — Responsive Refinements
+   Mobile-first polish so Prabha feels a luxury experience on her phone too
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  .nav-links {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .memories-scrapbook {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .memory-card,
+  .memory-card.size-square,
+  .memory-card.size-tall {
+    grid-column: span 3;
+  }
+
+  .memory-card.size-wide,
+  .memory-card.size-feature {
+    grid-column: span 6;
+  }
+
+  .reasons-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 66px;
+  }
+
+  .brand-date {
+    font-size: 0.6rem;
+    letter-spacing: 0.16em;
+  }
+
+  .videos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .counter-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+
+  .counter-unit {
+    padding: 18px 8px;
+  }
+
+  .counter-value {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+
+  .counter-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+  }
+
+  .memory-card[data-tilt="left"] .memory-frame,
+  .memory-card[data-tilt="right"] .memory-frame,
+  .memory-card[data-tilt="slight-left"] .memory-frame,
+  .memory-card[data-tilt="slight-right"] .memory-frame {
+    transform: rotate(0deg);
+  }
+
+  .lightbox-stage {
+    max-height: 58vh;
+    aspect-ratio: 4 / 3;
+  }
+
+  .lightbox-prev {
+    top: auto;
+    bottom: 24px;
+    left: 24%;
+    transform: none;
+  }
+  .lightbox-prev:hover { transform: scale(1.06); }
+
+  .lightbox-next {
+    top: auto;
+    bottom: 24px;
+    right: 24%;
+    transform: none;
+  }
+  .lightbox-next:hover { transform: scale(1.06); }
+
+  .music-volume {
+    display: none;
+  }
+
+  .music-player {
+    padding: 6px 12px 6px 6px;
+    gap: 8px;
+  }
+
+  .music-toggle-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .music-meta {
+    min-width: 64px;
+  }
+
+  .chapter-footer-inner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .chapter-nav-link.next {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .memories-scrapbook {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .memory-card,
+  .memory-card.size-square,
+  .memory-card.size-tall,
+  .memory-card.size-wide,
+  .memory-card.size-feature {
+    grid-column: span 1;
+  }
+
+  .memory-card.size-feature .memory-media {
+    aspect-ratio: 4 / 3;
+  }
+
+  .reasons-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reason-card,
+  .reason-card-inner {
+    min-height: 196px;
+  }
+
+  .btn {
+    padding: 14px 24px;
+    font-size: 0.88rem;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .cake-actions .btn,
+  .finale-actions .btn,
+  .reasons-controls .btn,
+  .letter-controls .btn {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .letter-paper {
+    padding: 28px 20px 36px;
+  }
+
+  .letter-paper::before {
+    inset: 9px;
+  }
+
+  .wax-seal {
+    width: 58px;
+    height: 58px;
+  }
+
+  .wax-seal svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .cake-container {
+    transform: scale(0.92);
+    margin: 4px auto 20px;
+  }
+
+  .exit-surprise-card {
+    padding: 28px 20px 32px;
+  }
+
+  .exit-surprise-close {
+    top: 12px;
+    right: 12px;
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand-title {
+    font-size: 1.05rem;
+  }
+
+  .brand-monogram {
+    width: 34px;
+    height: 34px;
+    font-size: 0.92rem;
+  }
+
+  .cake-container {
+    transform: scale(0.84);
+  }
+}
